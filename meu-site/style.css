@@ -1,0 +1,173 @@
+/* Importando a fonte fofa Fredoka */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Fredoka', sans-serif;
+}
+
+body {
+    background-color: #ffeef2; /* Fundo rosa claro */
+    background-image: radial-gradient(#ffb6c1 10%, transparent 10%);
+    background-size: 20px 20px; /* Efeito de bolinhas */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* O Quadrado Branco Principal */
+.notepad-conteiner {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    border: 4px solid #ffb6c1;
+    border-radius: 25px;
+    box-shadow: 0px 8px 0px #ffcad4;
+    padding: 30px 25px;
+    display: flex;
+    flex-direction: column; /* Alinha Header, Input e Notas um embaixo do outro */
+    gap: 20px;             /* Dá um espaçamento lindo entre cada bloco */
+}
+
+/* Cabeçalho */
+header {
+    text-align: center;
+    display: flex;
+    flex-direction: column; /* Alinha o título, subtítulo e o GIF em linha vertical */
+    align-items: center;
+    gap: 8px;
+    border-bottom: 2px dashed #ffb6c1;
+    padding-bottom: 20px;
+}
+
+header h1 {
+    color: #ff6b8b;
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    color: #ff94a4;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* Centralizando e ajustando a Hello Kitty */
+.mascot {
+    margin-top: 5px;
+    display: flex;
+    justify-content: center;
+}
+
+.mascot img {
+    width: 90px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Área de Entrada (Input e Botão) */
+.input-area {
+    display: flex;
+    flex-direction: column; /* Faz o botão ficar EMBAIXO da barra de texto */
+    gap: 12px;
+}
+
+#note-input {
+    width: 100%;
+    padding: 14px 15px;
+    border: 2px solid #ffcad4;
+    border-radius: 15px;
+    outline: none;
+    font-size: 0.95rem;
+    color: #555;
+    text-align: center; /* Deixa o texto digitado centralizado e fofo */
+}
+
+#note-input::placeholder {
+    color: #ffccd5;
+}
+
+#add-note-btn {
+    background-color: #ff6b8b;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    box-shadow: 0 4px 0 #d64f6e;
+    width: 100%;
+    transition: transform 0.1s, background-color 0.2s;
+}
+
+#add-note-btn:hover {
+    background-color: #ff85a0;
+}
+
+#add-note-btn:active {
+    transform: translateY(4px);
+    box-shadow: none;
+}
+
+/* Lista de Notas */
+.notes-area {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.notes-area h2 {
+    color: #ff6b8b;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+#notes-list {
+    display: flex;
+    flex-direction: column; /* Notas acumulam uma abaixo da outra */
+    gap: 10px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+/* Balãozinho de cada nota */
+.note-item {
+    background-color: #fff5f7;
+    border-left: 5px solid #ff85a0;
+    padding: 12px 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.note-text {
+    color: #666;
+    font-size: 0.95rem;
+    word-break: break-word;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #ffcad4;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.delete-btn:hover {
+    color: #ff6b8b;
+}
+
+/* Barra de rolagem */
+#notes-list::-webkit-scrollbar {
+    width: 5px;
+}
+#notes-list::-webkit-scrollbar-thumb {
+    background-color: #ffcad4;
+    border-radius: 10px;
+}
